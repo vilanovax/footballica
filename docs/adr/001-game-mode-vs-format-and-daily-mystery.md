@@ -115,3 +115,5 @@ Hybrid schema (implemented in `prisma/schema.prisma`):
 ## Mode Placement Catalog (`GameConfig.liveModes`)
 
 Live visual modes (Mystery / Grid / Star Path / Memory) are **engines**, not permanent Play cards. Placement — whether each mode is offered as a Duel special and/or included in the GotD rotator — is stored in `GameConfig.liveModes` and edited from Admin `/admin/modes`. Content panels (`/admin/mystery`, `/admin/grid`, `/admin/star-path`, `/admin/memory`) publish daily puzzles; toggles only gate surfaces.
+
+**Living product map:** [game-modes.md](../game-modes.md) (workflows, Play IA, format vs mode cheat-sheet).

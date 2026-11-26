@@ -33,6 +33,14 @@ Useful scripts:
 | `npm run db:status` | Show migration status |
 | `npm run vercel-build` | Migrate + build (Vercel) |
 
+## Docs
+
+| Doc | Purpose |
+| --- | --- |
+| [docs/game-modes.md](./docs/game-modes.md) | Core modes, Live engines, formats, workflows |
+| [docs/economy.md](./docs/economy.md) | Currencies, rewards, Live-Ops knobs |
+| [docs/adr/](./docs/adr/) | Architecture Decision Records |
+
 ## Stack
 
 Next.js · Tailwind · Framer Motion · Prisma · PostgreSQL · Zustand

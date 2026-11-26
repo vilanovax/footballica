@@ -2,7 +2,7 @@
 
 - **Status:** Current as of 2026-08-02
 - **Authority:** Implementation in code + `GameConfig` defaults; design decisions in [ADR 003](./adr/003-club-tycoon-economy-phase-a.md)
-- **Related:** [ADR 001](./adr/001-game-mode-vs-format-and-daily-mystery.md) (modes / GotD), [ADR 002](./adr/002-campaign-and-grid-pillars.md) (campaign / grid)
+- **Related:** [game-modes.md](./game-modes.md) (modes / workflows), [ADR 001](./adr/001-game-mode-vs-format-and-daily-mystery.md) (modes / GotD), [ADR 002](./adr/002-campaign-and-grid-pillars.md) (campaign / grid)
 
 This document describes **all currency systems**, **sources & sinks**, **runtime flows**, **Live-Ops knobs**, and **what has already shipped**. Numbers below are **defaults** from `lib/game/economy.ts` — Admin CMS may override them at runtime via the `GameConfig` singleton.
 

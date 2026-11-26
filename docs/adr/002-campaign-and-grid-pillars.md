@@ -3,6 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-07-28
 - **Supersedes / extends:** [ADR 001](./001-game-mode-vs-format-and-daily-mystery.md) §4 non-goals #1–2 and follow-up #6
+- **Living product map:** [game-modes.md](../game-modes.md)
 
 ## Context
 
