@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: footballica-db
+    restart: unless-stopped
+    ports:
+      - "5436:5432"
+    environment:
+      POSTGRES_USER: footballica
+      POSTGRES_PASSWORD: footballica
+      POSTGRES_DB: footballica
+    volumes:
+      - footballica_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U footballica -d footballica"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  footballica_pg:

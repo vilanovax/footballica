@@ -59,10 +59,10 @@ export async function getDuelInbox(): Promise<GetDuelInboxResult> {
     });
   });
 
-  const user = await getCurrentUser();
-  if (!user) return { ok: false, error: "not_authenticated" };
-
   try {
+    const user = await getCurrentUser();
+    if (!user) return { ok: false, error: "not_authenticated" };
+
     const rows = await prisma.duelMatch.findMany({
       where: {
         turnUserId: user.id,
@@ -114,10 +114,10 @@ export async function getDuelInbox(): Promise<GetDuelInboxResult> {
  * Full inbox preview stays on Club / Play loaders via `getDuelInbox`.
  */
 export async function getDuelInboxCount(): Promise<GetInboxCountResult> {
-  const user = await getCurrentUser();
-  if (!user) return { ok: false, error: "not_authenticated" };
-
   try {
+    const user = await getCurrentUser();
+    if (!user) return { ok: false, error: "not_authenticated" };
+
     const rows = await prisma.duelMatch.findMany({
       where: {
         turnUserId: user.id,
